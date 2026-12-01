@@ -1,15 +1,9 @@
-import { Component, signal } from '@angular/core';
-import { Drawer } from '../drawer/drawer'
+import { Component } from '@angular/core';
 @Component({
   selector: 'app-header',
-  imports: [Drawer],
+  imports: [],
   templateUrl: './header.html',
-  styleUrl: './header.css',
-  host : {
-    'class': 'header'
-  }
+  styleUrl: './header.css'
 })
 export class Header {
-  isLeftDrawerOpen = signal(false);
-  isRightDrawerOpen = signal(false);
 }

@@ -1,11 +1,11 @@
 :root {
---color-header: #060a54;
---color-text-header: rgb(232, 200, 141);
---color-text-black: black;
---color-bg:#dcddde;
+    --color-bg: #dcddde;
+    --color-header: #060a54;
+    --color-text-header: rgb(232, 200, 141);
+    --color-text-black: black;
 }
 
-body{
+body {
     margin: 0;
     padding: 0;
     background-color: var(--color-bg);

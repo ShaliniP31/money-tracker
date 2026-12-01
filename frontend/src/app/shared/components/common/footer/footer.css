@@ -1,10 +1,9 @@
-:host {
+.footer {
     font-size: x-small;
-    font-weight: bolder;
+    font-weight: bold;
+    font-family: 'Times New Roman';
     color: var(--color-text-black);
-    font-family: 'Times New Roman', Times, serif, sans-serif;
-    display: flex;
-    justify-content: center;
+    text-align: center;
     height: 5px;
     position: fixed;
     bottom: 0;
