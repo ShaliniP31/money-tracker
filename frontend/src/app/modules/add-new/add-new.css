@@ -1,0 +1,48 @@
+.add-container {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+}
+
+.add-button {
+    background-color: var(--color-header);
+    border-radius: 50px;
+    width: 70px;
+    height: 70px;
+    border: 1px solid var(--color-text-black);
+    cursor: pointer;
+}
+
+.add-list {
+    position: absolute;
+    z-index: 1000;
+    background-color: var(--color-bg);
+    list-style: none;
+    width: 200px;
+    right: 0;
+    bottom: -20px;
+    border: 1px solid var(--color-header);
+    font-size: large;
+    font-family: 'Times New Roman';
+    padding: 0;
+    border-radius: 5px;
+
+    opacity: 0;
+    visibility: hidden;
+}
+
+.add-list-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.add-list-items {
+    padding: 10px;
+}
+
+.add-list-items:hover {
+    background-color: var(--color-header);
+    color: white;
+    font-weight: bold;
+}

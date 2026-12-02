@@ -1,0 +1,11 @@
+<div class="add-container" (mouseenter)="showAddList.set(true)" (mouseleave)="showAddList.set(false)">
+    <button class="add-button">
+        <i class="fa-solid fa-plus" style="color: rgb(255, 255, 255); font-size: 25px"></i>
+    </button>
+
+    <ul class="add-list" [class.add-list-open]="showAddList()">
+        @for(item of addNewMenu; track $index){
+        <li class="add-list-items">{{item.name}}</li>
+        }
+    </ul>
+</div>
