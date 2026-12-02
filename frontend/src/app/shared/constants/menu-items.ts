@@ -7,4 +7,13 @@ export class MenuItems {
         { name: "Category" },
         { name: "Merchant" }
     ];
+
+    public static readonly SIDE_BAR_MENU = [
+        { name: "Transactions", icon: "fa-money-check" },
+        { name: "Accounts", icon: "fa-layer-group" }
+        // { name: "Categories" },
+        // { name: "Merchants" },
+        // { name: "Reports" }
+    ];
+
 }

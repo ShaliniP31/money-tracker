@@ -6,4 +6,20 @@
 
 .app-content{
     flex: 1 0 auto;
+    display: flex;
+    padding-top: 50px;
+}
+
+.route-container {
+    height: 100%;
+    width: 100%;
+}
+
+.route-container.with-sidebar{
+    width: calc(100% - 75px); /*subtract width of sidebar*/
+}
+
+.sidebar-container{
+    height: 100%;
+    width: 75px;
 }
