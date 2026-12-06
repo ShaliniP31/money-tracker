@@ -1,0 +1,7 @@
+:root {
+    --color-01: oklch(0.984 0.019 200.873);
+    --color-02: oklch(0.609 0.126 221.723);
+    --color-03: oklch(0.302 0.056 229.695);
+    --color-black: oklch(0.145 0 0);
+    --color-white: oklch(0.985 0 0);
+}

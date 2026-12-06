@@ -1,12 +1,6 @@
-:root {
-    --color-bg: #dcddde;
-    --color-header: #060a54;
-    --color-text-header: rgb(232, 200, 141);
-    --color-text-black: black;
-}
+@import 'app/shared/constants/colors.css';
 
 body {
     margin: 0;
     padding: 0;
-    background-color: var(--color-bg);
 }

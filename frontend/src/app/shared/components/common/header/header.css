@@ -1,15 +1,23 @@
 .header {
-    background-color: var(--color-header);
+    background-color: var(--color-03);
     font-size: x-large;
     font-weight: bolder;
-    padding: 10px 25px;
-    color: var(--color-text-header);
+    padding: 5px 10px;
+    color: var(--color-01);
     font-family: 'Times New Roman', Times, serif, sans-serif;
     display: flex;
-    height: 30px;
+    height: 50px;
     justify-content: space-between;
     position: fixed;
     align-items: center;
-    left: 0;
-    right: 0;
+    top: 0;
+    width: 100%;
+}
+
+i {
+    padding-right: 25px;
+}
+
+span {
+    cursor: pointer;
 }

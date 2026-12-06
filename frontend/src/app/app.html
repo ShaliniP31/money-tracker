@@ -1,16 +1,11 @@
-<div class="app">
-    <app-header />
-    <div class="app-content">
-        @if(showSideBar()) {
-            <div class="sidebar-container">
-                <app-sidebar/>
-            </div>
-        }
-        <div class="route-container" [ngClass]="showSideBar() ? 'with-sidebar': ''">
-            <router-outlet />
-                <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1> <h1>Money Tracker</h1>
-        </div>
+<app-header />
+<div class="app-content">
+    @if(showSideBar()) {
+        <app-sidebar />
+    }
+    <div class="route-container" [ngClass]="showSideBar() ? 'with-sidebar': ''">
+        <router-outlet />
     </div>
-    <app-add-new />
-    <app-footer />
 </div>
+<app-add-new />
+<app-footer />

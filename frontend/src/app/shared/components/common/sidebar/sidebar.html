@@ -3,9 +3,9 @@
     <ul>
         @for(item of sideBarMenu; track $index){
         @if(!isExpanded()) {
-        <li class="items"><i class="fa-solid {{item.icon}}" style="color: rgb(0, 0, 0);"></i></li>
+        <li class="items"><i class="fa-solid {{item.icon}}" style="color: var(--color-03);"></i></li>
         } @else{
-        <li class="items-expanded"><i class="fa-solid {{item.icon}}" style="color: rgb(0, 0, 0);"></i> {{item.name}}
+        <li class="items-expanded"><i class="fa-solid {{item.icon}}" style="color: var(--color-01);"></i> {{item.name}}
         </li>
         }}
     </ul>
