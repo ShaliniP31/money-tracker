@@ -2,9 +2,10 @@ import { Component, signal } from '@angular/core';
 import { Header } from './shared/components/common/header/header'
 import { Footer } from './shared/components/common/footer/footer'
 import { AddNew } from './modules/add-new/add-new';
-import { RouterOutlet } from '@angular/router';
+import { RouterOutlet, Router, ActivatedRoute, NavigationEnd } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { Sidebar } from './shared/components/common/sidebar/sidebar';
+import { filter } from 'rxjs/operators';
 
 @Component({
   selector: 'app-root',
@@ -13,5 +14,25 @@ import { Sidebar } from './shared/components/common/sidebar/sidebar';
   styleUrl: './app.css'
 })
 export class App {
-showSideBar = signal(true);
+  protected showSideBar = signal(true);
+
+  // Added to check for required routing data
+  constructor(
+    private router: Router,
+    private activatedRoute: ActivatedRoute
+  ) {
+    this.router.events
+      .pipe(filter(event => event instanceof NavigationEnd))
+      .subscribe(() => {
+        let route = this.activatedRoute;
+
+        while (route.firstChild) {
+          route = route.firstChild;
+        }
+
+        this.showSideBar.set(
+          route.snapshot.data['showSideBar'] ?? false
+        );
+      });
+  }
 }

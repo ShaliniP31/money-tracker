@@ -4,4 +4,5 @@
     --color-03: oklch(0.302 0.056 229.695);
     --color-black: oklch(0.145 0 0);
     --color-white: oklch(0.985 0 0);
+    --color-gray: oklch(0.863 0 0);
 }
