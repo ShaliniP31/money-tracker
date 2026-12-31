@@ -10,16 +10,9 @@
     flex: 1;
     box-sizing: border-box;
     margin: 10px;
-    border-radius: 5px;
-    overflow-y: scroll;
-    /* scrollbar-color: #888 red; */
+    border-radius: 5px;    
 }
 
 .route-container.with-sidebar {
     width: calc(100% - 75px);
-}
-
-.route-container::-webkit-scrollbar-track {
-  background: #f1f1f1; /* Track background */
-  border-radius: 4px;
 }

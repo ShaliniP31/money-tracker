@@ -4,7 +4,6 @@
     font-weight: bolder;
     padding: 5px 10px;
     color: var(--color-01);
-    font-family: 'Times New Roman', Times, serif, sans-serif;
     display: flex;
     height: 50px;
     justify-content: space-between;
