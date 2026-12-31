@@ -1,0 +1,10 @@
+<div class="toolbar-container">
+    @for(button of buttons(); track $index){
+        @if(button.link){
+            <button [routerLink]="button.link">{{button.label}}</button>
+        }
+        @else if(button.action){
+            <button (click)="onButtonClick(button.action)">{{button.label}}</button>
+        }
+    }
+</div>
