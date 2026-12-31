@@ -1,1 +1,17 @@
-<app-toolbar [buttons]="toolbarButtons" (buttonClick)="onButtonClick($event)"/>
+<app-toolbar [buttons]="toolbarButtons" (buttonClick)="onButtonClick($event)" />
+
+<form>
+    <div>
+        <label for="cname">Category Name: </label>
+        <input type="text" id="cname" />
+    </div>
+
+    <div>
+        <label for="ttype">Transaction Type: </label>
+        <select id="ttype">
+            @for (item of selectItems; track $index){
+            <option [value]="item.ttype_id">{{item.ttype_val}}</option>
+            }
+        </select>
+    </div>
+</form>
