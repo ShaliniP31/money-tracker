@@ -1,5 +1,6 @@
 package org.shalini.backend.entity;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
@@ -13,8 +14,13 @@ import org.hibernate.annotations.Immutable;
 public class RefTransactionType {
 
     @Id
-    private Long ttype_id;
-    private String ttype_val;
-    private Boolean ttype_opt;
+    @Column(name = "id", insertable = false, updatable = false)
+    private Long id;
+
+    @Column(name = "value", insertable = false, updatable = false)
+    private String value;
+
+    @Column(name = "default_option", insertable = false, updatable = false)
+    private Boolean defaultOption;
 
 }

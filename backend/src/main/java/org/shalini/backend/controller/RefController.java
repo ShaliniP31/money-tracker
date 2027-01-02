@@ -2,7 +2,7 @@ package org.shalini.backend.controller;
 
 import lombok.RequiredArgsConstructor;
 import org.shalini.backend.entity.RefTransactionType;
-import org.shalini.backend.repository.RefRepository;
+import org.shalini.backend.repository.RefTransactionTypeRepository;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -14,10 +14,10 @@ import java.util.List;
 @RequestMapping("v1/ref")
 public class RefController {
 
-    private final RefRepository refRepository;
+    private final RefTransactionTypeRepository refTransactionTypeRepository;
 
     @GetMapping("/transactionTypes")
     public List<RefTransactionType> getAllTransactionTypes() {
-        return refRepository.findAll();
+        return refTransactionTypeRepository.findAll();
     }
 }
