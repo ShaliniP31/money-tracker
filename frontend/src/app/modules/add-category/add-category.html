@@ -1,17 +1,22 @@
 <app-toolbar [buttons]="toolbarButtons" (buttonClick)="onButtonClick($event)" />
 
-<form>
+<form [formGroup]="form">
     <div>
-        <label for="cname">Category Name: </label>
-        <input type="text" id="cname" />
+        <label for="cname">Name: </label>
+        <input type="text" id="cname" formControlName="name"/>
     </div>
 
     <div>
         <label for="ttype">Transaction Type: </label>
-        <select id="ttype">
-            @for (item of selectItems; track $index){
-            <option [value]="item.ttype_id">{{item.ttype_val}}</option>
+        <select id="ttype" formControlName="rtt">
+            @for (item of selectItems(); track item.id){
+            <option [ngValue]="item.id">{{ item.value }}</option>
             }
         </select>
+    </div>
+
+    <div>
+        <label for="cdesc">Description: </label>
+        <input type="text" id="cdesc" formControlName="desc"/>
     </div>
 </form>
